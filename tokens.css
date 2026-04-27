@@ -1,0 +1,311 @@
+/* ============================================
+   INOWEI — Design Tokens (v1.1.0)
+   Dark mode only. Accent: Rich Crimson.
+   Import this file into any project:
+   <link rel="stylesheet" href="tokens.css">
+   Or: @import url('tokens.css');
+   ============================================ */
+
+:root {
+  /* ----------------------------------------
+     COLORS — Backgrounds
+     ---------------------------------------- */
+  --color-bg-primary:    #0A0A0B;
+  --color-bg-surface:    #141416;
+  --color-bg-elevated:   #1A1A1E;
+  --color-bg-overlay:    rgba(10, 10, 11, 0.85);
+
+  /* ----------------------------------------
+     COLORS — Borders
+     ---------------------------------------- */
+  --color-border:        #27272A;
+  --color-border-hover:  #3F3F46;
+  --color-border-subtle: rgba(255, 255, 255, 0.05);
+
+  /* ----------------------------------------
+     COLORS — Text
+     ---------------------------------------- */
+  --color-text-primary:    #F5F5F5;
+  --color-text-secondary:  #A1A1AA;
+  --color-text-muted:      #71717A;
+  --color-text-inverse:    #0A0A0B;
+
+  /* ----------------------------------------
+     COLORS — Accent (Rich Crimson)
+     ---------------------------------------- */
+  --color-accent:            #D94F4F;
+  --color-accent-hover:      #B83A3A;
+  --color-accent-light:      #E87373;
+  --color-accent-glow:       rgba(217, 79, 79, 0.15);
+  --color-accent-glow-strong: rgba(217, 79, 79, 0.3);
+  --color-accent-bg:         rgba(217, 79, 79, 0.08);
+
+  /* ----------------------------------------
+     COLORS — Semantic
+     ---------------------------------------- */
+  --color-amber:       #F59E0B;
+  --color-amber-bg:    rgba(245, 158, 11, 0.1);
+  --color-emerald:     #10B981;
+  --color-emerald-bg:  rgba(16, 185, 129, 0.1);
+  --color-rose:        #F43F5E;
+  --color-rose-bg:     rgba(244, 63, 94, 0.1);
+  --color-sky:         #0EA5E9;
+  --color-sky-bg:      rgba(14, 165, 233, 0.1);
+
+  /* ----------------------------------------
+     TYPOGRAPHY — Font Families
+     ---------------------------------------- */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body:    'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', monospace;
+
+  /* ----------------------------------------
+     TYPOGRAPHY — Font Sizes (rem)
+     ---------------------------------------- */
+  --text-xs:    0.75rem;    /* 12px */
+  --text-sm:    0.875rem;   /* 14px */
+  --text-base:  1rem;       /* 16px */
+  --text-lg:    1.125rem;   /* 18px */
+  --text-xl:    1.25rem;    /* 20px */
+  --text-2xl:   1.5rem;     /* 24px */
+  --text-3xl:   1.875rem;   /* 30px */
+  --text-4xl:   2.25rem;    /* 36px */
+  --text-5xl:   2.75rem;    /* 44px */
+  --text-6xl:   3.5rem;     /* 56px */
+
+  /* ----------------------------------------
+     TYPOGRAPHY — Font Weights
+     ---------------------------------------- */
+  --weight-normal:    400;
+  --weight-medium:    500;
+  --weight-semibold:  600;
+  --weight-bold:      700;
+
+  /* ----------------------------------------
+     TYPOGRAPHY — Line Heights
+     ---------------------------------------- */
+  --leading-tight:    1.1;
+  --leading-snug:     1.2;
+  --leading-normal:   1.5;
+  --leading-relaxed:  1.6;
+  --leading-loose:    1.7;
+
+  /* ----------------------------------------
+     TYPOGRAPHY — Letter Spacing
+     ---------------------------------------- */
+  --tracking-tighter: -0.03em;
+  --tracking-tight:   -0.02em;
+  --tracking-normal:  0;
+  --tracking-wide:    0.02em;
+  --tracking-wider:   0.05em;
+  --tracking-widest:  0.1em;
+
+  /* ----------------------------------------
+     SPACING (rem)
+     ---------------------------------------- */
+  --space-1:   0.25rem;   /* 4px */
+  --space-2:   0.5rem;    /* 8px */
+  --space-3:   0.75rem;   /* 12px */
+  --space-4:   1rem;      /* 16px */
+  --space-5:   1.25rem;   /* 20px */
+  --space-6:   1.5rem;    /* 24px */
+  --space-8:   2rem;      /* 32px */
+  --space-10:  2.5rem;    /* 40px */
+  --space-12:  3rem;      /* 48px */
+  --space-16:  4rem;      /* 64px */
+  --space-20:  5rem;      /* 80px */
+  --space-24:  6rem;      /* 96px */
+  --space-30:  7.5rem;    /* 120px */
+
+  /* ----------------------------------------
+     BORDER RADIUS
+     ---------------------------------------- */
+  --radius-sm:    6px;
+  --radius-md:    10px;
+  --radius-lg:    12px;
+  --radius-xl:    16px;
+  --radius-2xl:   20px;
+  --radius-full:  9999px;
+
+  /* ----------------------------------------
+     SHADOWS
+     ---------------------------------------- */
+  --shadow-sm:    0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md:    0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-lg:    0 8px 24px rgba(0, 0, 0, 0.3);
+  --shadow-xl:    0 20px 40px rgba(0, 0, 0, 0.3);
+  --shadow-glow:  0 0 30px var(--color-accent-glow-strong);
+
+  /* ----------------------------------------
+     TRANSITIONS
+     ---------------------------------------- */
+  --ease-out:     cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-bounce:  cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --duration-fast:   150ms;
+  --duration-base:   250ms;
+  --duration-slow:   400ms;
+  --duration-slower: 600ms;
+
+  /* ----------------------------------------
+     LAYOUT
+     ---------------------------------------- */
+  --container-max:    1200px;
+  --container-padding: 24px;
+  --section-padding:  120px;
+  --section-padding-mobile: 80px;
+  --nav-height:       72px;
+
+  /* ----------------------------------------
+     Z-INDEX SCALE
+     ---------------------------------------- */
+  --z-base:     1;
+  --z-dropdown: 10;
+  --z-sticky:   50;
+  --z-nav:      100;
+  --z-overlay:  200;
+  --z-modal:    300;
+  --z-toast:    400;
+
+  /* ----------------------------------------
+     BREAKPOINTS (reference only — use in media queries)
+     ---------------------------------------- */
+  /* --bp-sm:  640px   */
+  /* --bp-md:  768px   */
+  /* --bp-lg:  1024px  */
+  /* --bp-xl:  1280px  */
+}
+
+/* ============================================
+   UTILITY CLASSES (optional helpers)
+   ============================================ */
+
+/* Font families */
+.font-display { font-family: var(--font-display); }
+.font-body    { font-family: var(--font-body); }
+.font-mono    { font-family: var(--font-mono); }
+
+/* Text colors */
+.text-primary   { color: var(--color-text-primary); }
+.text-secondary { color: var(--color-text-secondary); }
+.text-muted     { color: var(--color-text-muted); }
+.text-accent    { color: var(--color-accent); }
+.text-amber     { color: var(--color-amber); }
+.text-emerald   { color: var(--color-emerald); }
+
+/* Backgrounds */
+.bg-primary  { background-color: var(--color-bg-primary); }
+.bg-surface  { background-color: var(--color-bg-surface); }
+.bg-elevated { background-color: var(--color-bg-elevated); }
+.bg-accent   { background-color: var(--color-accent); }
+
+/* Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-6);
+  background: var(--color-accent);
+  color: white;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--duration-base) var(--ease-out);
+}
+
+.btn-primary:hover {
+  background: var(--color-accent-hover);
+  box-shadow: var(--shadow-glow);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-6);
+  background: transparent;
+  color: var(--color-accent);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  border: 1.5px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--duration-base) var(--ease-out);
+}
+
+.btn-outline:hover {
+  background: var(--color-accent-glow);
+  transform: translateY(-1px);
+}
+
+/* Cards */
+.card {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8) var(--space-6);
+  transition: all var(--duration-slow) var(--ease-out);
+}
+
+.card:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+}
+
+/* Tech badges */
+.badge {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  transition: all var(--duration-fast) var(--ease-out);
+}
+
+.badge:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+/* Section headers */
+.section-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-widest);
+  margin-bottom: var(--space-3);
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(var(--text-3xl), 4vw, var(--text-5xl));
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tighter);
+  margin-bottom: var(--space-3);
+}
+
+.section-subheading {
+  font-size: var(--text-lg);
+  color: var(--color-text-secondary);
+  max-width: 520px;
+  line-height: var(--leading-relaxed);
+}
+
+/* Container */
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
