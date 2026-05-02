@@ -1,35 +1,35 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Layout, FileText, RefreshCw, TrendingUp } from 'lucide-react';
+import { Layout, RefreshCw } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const services = [
   {
     icon: Layout,
-    name: 'Web Design + Development',
+    name: 'Web Design & Development',
     description:
-      'End-to-end websites from design to deployment. For businesses that need a complete digital presence that looks professional and converts visitors into inquiries.',
+      'I design and build custom websites that look professional and help businesses build credibility online.',
   },
-  {
-    icon: FileText,
-    name: 'Landing Pages',
-    description:
-      'Fast, focused, high-converting single pages. Perfect for product launches, service promotions, or ad campaigns that need to turn clicks into customers.',
-  },
+  // {
+  //   icon: FileText,
+  //   name: 'Landing Pages',
+  //   description:
+  //     'Fast, focused, high-converting single pages. Perfect for product launches, service promotions, or ad campaigns that need to turn clicks into customers.',
+  // },
   {
     icon: RefreshCw,
     name: 'Website Redesign',
     description:
-      'Your current site looks outdated and is losing customers. I transform it into a modern, fast, trust-building experience that matches where your business is today.',
-  },
-  {
-    icon: TrendingUp,
-    name: 'SEO \u0026 Performance',
-    description:
-      'Speed optimization, search ranking improvements, and technical SEO. Because the best website is worthless if no one can find it.',
-  },
+      'If your current website looks outdated, I can redesign and rebuild it to feel modern, fast, and more trustworthy.'
+  }
+  // {
+  //   icon: TrendingUp,
+  //   name: 'SEO \u0026 Performance',
+  //   description:
+  //     'Speed optimization, search ranking improvements, and technical SEO. Because the best website is worthless if no one can find it.',
+  // },
 ];
 
 export default function Services() {

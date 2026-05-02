@@ -66,15 +66,15 @@ export default function Hero() {
               ref={labelRef}
               className="section-label opacity-0 translate-y-5 inline-block"
             >
-              FRONTEND DEVELOPER
+              WEB DESIGN & DEVELOPMENT
             </span>
 
             <h1
               ref={headlineRef}
               className="font-display font-bold text-4xl md:text-5xl lg:text-[56px] leading-[1.1] tracking-[-0.03em] text-[#F5F5F5] mt-4 opacity-0 translate-y-8"
             >
-              I build websites that turn visitors into{' '}
-              <span className="text-[#D94F4F]">customers</span>
+              I build websites that make service businesses{' '}
+              <span className="text-[#D94F4F]">look as credible online</span> as they are in real life
             </h1>
 
             <p
@@ -82,7 +82,7 @@ export default function Hero() {
               className="text-lg text-[#A1A1AA] mt-6 max-w-[480px] leading-relaxed opacity-0 translate-y-5"
             >
               Trust-building websites for design studios, architectural firms,
-              and service businesses. From Figma to live production.
+              and service businesses.
             </p>
 
             <div

@@ -2,8 +2,8 @@ import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ExternalLink, Github } from 'lucide-react';
-import udemeilityImg from '../assets/images/project-udemeility.png';
-import okikeImg from '../assets/images/project-okike.png';
+import udemeilityImg from '../assets/images/project-udemeility.webp';
+import okikeImg from '../assets/images/project-okike.webp';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -24,7 +24,7 @@ const projects: Project[] = [
     description:
       'Udemelity needed a site that did not look like every other electrical contractor. I built a trust-focused experience that sets them apart.',
     result: "'Professional one, the best of its kind' — client feedback",
-    tags: ['React', 'Tailwind CSS', 'HTML'],
+    tags: ['Tailwind CSS', 'HTML'],
     image: udemeilityImg,
     liveUrl: 'https://udemility-site.vercel.app',
     // githubUrl: '#',
@@ -34,7 +34,7 @@ const projects: Project[] = [
     name: 'Okike PLC',
     description:
       'A premium multi-page site for a Port Harcourt architectural firm. The brief: make it feel as refined as their interior work. Scroll-triggered animations guide visitors through services, portfolio, and process — building trust at every scroll.',
-    result: 'Streamlined property search for tenants and landlords',
+    result: 'Modern website for an architectural firm that reflects their brand and helps them connect with clients.',
     tags: ['React', 'Tailwind CSS', 'Framer Motion'],
     image: okikeImg,
     liveUrl: 'https://okikeplc-test-run.netlify.app',
