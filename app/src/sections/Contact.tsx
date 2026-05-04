@@ -186,6 +186,7 @@ export default function Contact() {
                   className="input-field appearance-none cursor-pointer"
                 >
                   <option value="New Project">New Project</option>
+                  <option value="Website Development">Website Development</option>
                   <option value="Website Redesign">Website Redesign</option>
                   <option value="Landing Page">Landing Page</option>
                   <option value="Other">Other</option>
