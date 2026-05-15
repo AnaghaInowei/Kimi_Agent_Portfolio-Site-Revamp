@@ -73,7 +73,7 @@ export default function SocialProof() {
           ref={textRef}
           className="font-display text-xl md:text-2xl text-[#F5F5F5] italic leading-[1.4] -mt-6"
         >
-          Thank you so much, Mr Inowei David, for the website it&apos;s a
+          Thank you so much, Mr Inowei Anagha, for the website it&apos;s a
           professional one. The best of it&apos;s kind. Myself and the company
           appreciate your endless effort in putting all of it together.
           You&apos;re highly appreciated.
@@ -85,6 +85,9 @@ export default function SocialProof() {
         />
 
         <div ref={clientRef}>
+          <p className="font-semibold text-base text-[#F5F5F5]">
+            Mr Udeme Sunday
+          </p>
           <p className="font-semibold text-base text-[#F5F5F5]">
             Udemeility Electrical Services
           </p>
