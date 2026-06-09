@@ -81,8 +81,7 @@ export default function Hero() {
               ref={subRef}
               className="text-lg text-[#A1A1AA] mt-6 max-w-[480px] leading-relaxed opacity-0 translate-y-5"
             >
-              Trust-building websites for design studios, architectural firms,
-              and service businesses.
+              I design and build trust-building websites for service businesses, helping them look as credible online as they are in real life.
             </p>
 
             <div

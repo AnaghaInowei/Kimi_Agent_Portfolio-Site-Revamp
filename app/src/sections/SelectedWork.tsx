@@ -40,7 +40,7 @@ const projects: Project[] = [
     result: 'Modern website for an architectural firm that reflects their brand and helps them connect with clients.',
     tags: ['React', 'Tailwind CSS', 'Framer Motion'],
     image: okikeImg,
-    liveUrl: 'https://okikeplc-test-run.netlify.app',
+    liveUrl: 'https://my-project-okike.netlify.app/',
   },
 ];
 

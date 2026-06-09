@@ -105,10 +105,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-12 pt-6 border-t border-[#27272A] flex flex-col md:flex-row justify-between items-center gap-3">
           <p className="text-[13px] text-[#71717A]">
-            &copy; 2026 Inowei. All rights reserved.
-          </p>
-          <p className="text-[13px] text-[#71717A]">
-            Built with React &amp; Tailwind
+            &copy; {new Date().getFullYear()} Inowei. All rights reserved.
           </p>
         </div>
       </div>
