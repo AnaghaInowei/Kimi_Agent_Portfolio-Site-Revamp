@@ -73,8 +73,8 @@ export default function Hero() {
               ref={headlineRef}
               className="font-display font-bold text-4xl md:text-5xl lg:text-[56px] leading-[1.1] tracking-[-0.03em] text-[#F5F5F5] mt-4 opacity-0 translate-y-8"
             >
-              I build websites that make service businesses{' '}
-              <span className="text-[#D94F4F]">look as credible online</span> as they are in real life
+              Making You{' '}
+              <span className="text-[#D94F4F]">look as credible online</span> compared to the quality of work you deliver
             </h1>
 
             <p

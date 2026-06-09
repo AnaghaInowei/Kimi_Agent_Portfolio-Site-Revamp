@@ -92,7 +92,7 @@ export const caseStudies: CaseStudy[] = [
     client: 'Okike PLC',
     industry: 'Architecture & Interior Design',
     location: 'Port Harcourt, Nigeria',
-    liveUrl: 'https://okikeplc-test-run.netlify.app',
+    liveUrl: 'https://my-project-okike.netlify.app/',
     tags: ['React', 'Tailwind CSS', 'Framer Motion'],
     heroImage: okikeImg,
     problem: {
